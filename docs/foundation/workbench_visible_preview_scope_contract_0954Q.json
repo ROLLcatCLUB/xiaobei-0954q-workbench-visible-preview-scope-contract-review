@@ -1,0 +1,73 @@
+{
+  "stage_id": "0954Q_WORKBENCH_VISIBLE_PREVIEW_SCOPE_CONTRACT",
+  "line_id": "0954_RENDER_LINE",
+  "stage_type": "scope_contract_only",
+  "previous_stage": "0954P_ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_SEAL",
+  "previous_status": "ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_SEALED",
+  "final_status": "WORKBENCH_VISIBLE_PREVIEW_SCOPE_CONTRACT_PASS",
+  "recommended_next_stage": "0954R_WORKBENCH_VISIBLE_PREVIEW_APPLY_CONTRACT_OR_GATE",
+  "next_stage_requires_explicit_decision": true,
+  "source": {
+    "source_stage": "0954P_ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_SEAL",
+    "source_kind": "0954P sealed readonly candidate asset",
+    "sealed_asset": "frontend/workbench/preview_bridge_candidates/art_render_blocks_readonly_preview_candidate_0954N.json",
+    "readonly_candidate_asset_locked": true
+  },
+  "target": {
+    "target_kind": "future workbench visible preview candidate only",
+    "mode": "scope_contract_only_no_visible_apply",
+    "visible_preview_apply_allowed_now": false,
+    "visible_ui_bridge_created": false,
+    "route_created": false,
+    "runtime_import_allowed": false,
+    "active_render_allowed": false
+  },
+  "boundary_flags": {
+    "scope_contract_only": true,
+    "visible_preview_apply_allowed_now": false,
+    "readonly_candidate_asset_locked": true,
+    "readonly_candidate_asset_modified": false,
+    "index_html_modified": false,
+    "frontend_runtime_modified": false,
+    "component_grid_behavior_changed": false,
+    "backend_modified": false,
+    "provider_modified": false,
+    "endpoint_created": false,
+    "route_created": false,
+    "visible_ui_bridge_created": false,
+    "runtime_import_allowed": false,
+    "runtime_import_performed": false,
+    "runtime_adapter_executed": false,
+    "active_render_allowed": false,
+    "active_render_plan_created": false,
+    "candidate_actions_made_executable": false,
+    "inactive_actions_made_executable": false,
+    "provider_called": false,
+    "memory_read": false,
+    "memory_write": false,
+    "feishu_read": false,
+    "feishu_writeback": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "server_deploy": false
+  },
+  "future_0954R_gate_requirements": {
+    "must_be_explicit_decision": true,
+    "may_choose_apply_contract_or_gate": true,
+    "must_not_inherit_runtime_permission_from_0954Q": true,
+    "must_keep_candidate_actions_inert_unless_explicitly_gated": true,
+    "must_decide_whether_index_or_runtime_files_can_be_touched": true
+  },
+  "evidence_basis": {
+    "0954P_seal_chain_verified": true,
+    "0954N_status": "ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_APPLY_PASS",
+    "0954O_status": "ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_SMOKE_PASS",
+    "sealed_asset": "frontend/workbench/preview_bridge_candidates/art_render_blocks_readonly_preview_candidate_0954N.json",
+    "readonly_preview_candidate": true,
+    "runtime_import_allowed": false,
+    "active_render_allowed": false,
+    "provider_called": false,
+    "memory_read": false,
+    "memory_write": false
+  }
+}

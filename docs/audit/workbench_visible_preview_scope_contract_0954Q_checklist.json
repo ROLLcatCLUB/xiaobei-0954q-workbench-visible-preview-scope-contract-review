@@ -1,0 +1,47 @@
+{
+  "stage_id": "0954Q_WORKBENCH_VISIBLE_PREVIEW_SCOPE_CONTRACT",
+  "checks": [
+    {
+      "id": "source_is_0954P_sealed_asset",
+      "status": "PASS",
+      "evidence": "frontend/workbench/preview_bridge_candidates/art_render_blocks_readonly_preview_candidate_0954N.json"
+    },
+    {
+      "id": "scope_contract_only_no_visible_apply",
+      "status": "PASS",
+      "visible_preview_apply_allowed_now": false
+    },
+    {
+      "id": "readonly_candidate_asset_locked",
+      "status": "PASS",
+      "readonly_candidate_asset_locked": true
+    },
+    {
+      "id": "no_index_or_runtime_or_component_grid_change",
+      "status": "PASS",
+      "index_html_modified": false,
+      "frontend_runtime_modified": false,
+      "component_grid_behavior_changed": false
+    },
+    {
+      "id": "no_runtime_provider_memory_feishu_scoring_export_deploy",
+      "status": "PASS",
+      "runtime_import_allowed": false,
+      "active_render_allowed": false,
+      "provider_called": false,
+      "memory_read": false,
+      "memory_write": false,
+      "feishu_read": false,
+      "feishu_writeback": false,
+      "formal_scoring": false,
+      "formal_export": false,
+      "server_deploy": false
+    },
+    {
+      "id": "next_stage_requires_explicit_decision",
+      "status": "PASS",
+      "next_stage": "0954R_WORKBENCH_VISIBLE_PREVIEW_APPLY_CONTRACT_OR_GATE",
+      "next_stage_requires_explicit_decision": true
+    }
+  ]
+}
